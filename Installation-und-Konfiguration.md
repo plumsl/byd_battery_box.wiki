@@ -24,12 +24,13 @@ Die Integration legt ein Gerät **BYD Battery-Box** (BMU) und je BMS ein Gerät 
 
 ![Abfrageintervalle](https://raw.githubusercontent.com/plumsl/byd_battery_box/main/docs/images/options-intervals.png)
 
-### Schritt 1: Abfrageintervalle
+### Schritt 1: Abfrage und Batterie
 
 | Option | Standard | Bereich | Bedeutung |
 |---|---|---|---|
 | Intervall Übersicht | 30 s | 10–600 s | SOC, Strom, Leistung, Energiezähler der BMU. Eine einzige kleine Anfrage. |
 | Intervall Zelldaten | 300 s | 60–3600 s | Zellspannungen, Temperaturen und Details aller BMS. Ein Durchlauf dauert ca. 5 s pro BMS; währenddessen kann sich Be Connect nicht verbinden. |
+| Nennkapazität je Modul | 15,36 kWh | 1–30 kWh | Energie eines Moduls (eines BMS). **LVL 15.4: 15,36 kWh, LVS 4.0: 4,0 kWh.** Die BMU meldet LVL und LVS mit demselben Typcode, deshalb muss LVS hier eingestellt werden. Wirkt auf Restenergie, nutzbare Kapazität und Vollzyklen; unter 8 kWh heißen die Geräte „LVS“. (ab 0.3.1) |
 
 Kürzere Intervalle als 10 s bzw. 60 s sind gesperrt: Die BMU aktualisiert ihre Werte selbst nur verzögert (siehe [Batteriewissen](Batteriewissen#trägheit-der-bmu-werte)), schnelleres Abfragen bringt nur Last.
 

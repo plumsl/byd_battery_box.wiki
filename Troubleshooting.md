@@ -33,6 +33,10 @@ The images are hosted on `raw.githubusercontent.com`. Some DNS or ad filters (Pi
 
 Up to version 0.3.0-beta.2 the normal end-of-charge bit was wrongly reported as "Cell overvoltage". From 0.3.0-beta.3 it is a note, not an alarm. See [Battery Knowledge](Battery-Knowledge#end-of-charge-and-the-charge-stop-status).
 
+### Remaining energy, capacity or full cycles are wrong (LVS)
+
+The BMU reports LVL and LVS the same way. Under Configure → step 1 set the **nominal capacity per module** to 4.0 kWh (LVS 4.0).
+
 ### Reporting a bug
 
 Open an issue on GitHub and attach the **diagnostics** (Settings → Devices & services → BYD Battery-Box → ⋮ → Download diagnostics). For protocol analysis set `custom_components.byd_battery_box: debug` in the logger.

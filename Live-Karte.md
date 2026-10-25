@@ -43,7 +43,7 @@ Jeder senkrechte Balken ist eine Zelle, beschriftet mit ihrer Spannung in mV. Di
 
 Die volle Farbe ist bei ±`scale_mv` (Standard 15 mV) erreicht. Bei halbvoller Batterie sind alle Zellen fast gleich grün – das ist bei LFP normal. Unterschiede zeigen sich erst bei voller oder fast leerer Batterie (siehe [Batteriewissen](Batteriewissen#die-flache-spannungskurve)).
 
-Ein kleines **Dreieck** oben in einer Zelle markiert die **auffälligste Zelle** dieses BMS aus der Zustandsanalyse. Ein farbiger Rahmen markiert balancierende Zellen, wenn `show_balancing_cells` aktiviert ist (experimentell, die Bit-Reihenfolge ist noch nicht bestätigt).
+Ein kleines **Dreieck** oben in einer Zelle markiert die **auffälligste Zelle** dieses BMS aus der Zustandsanalyse. Ein farbiger Rahmen markiert balancierende Zellen, wenn `show_balancing_cells` aktiviert ist (Bit-Reihenfolge ab 0.3.1 korrigiert und auf einer LVS bestätigt).
 
 ### Temperaturfühler
 

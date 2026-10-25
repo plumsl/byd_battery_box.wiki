@@ -13,7 +13,7 @@
 | **Traffic light** (top right) | Worst assessment of all BMS. |
 | **Health (SOH)** | SOH of the BMU in %. |
 | **Full cycles** | Energy discharged since commissioning ÷ nominal capacity. 1 full cycle = the whole nominal capacity discharged once, regardless of how many partial discharges. |
-| **Usable capacity** | Nominal capacity × SOH, below the nominal capacity (15.36 kWh per LVL). |
+| **Usable capacity** | Nominal capacity × SOH, below the nominal capacity (nominal capacity per module × number of BMS, configurable: LVL 15.36 kWh, LVS 4.0 kWh). |
 | **Last cycle** | Energy discharged between the last two full charges and how deep the battery was discharged. |
 
 ## One block per BMS

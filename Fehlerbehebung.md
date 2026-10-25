@@ -33,6 +33,10 @@ Die Bilder liegen auf `raw.githubusercontent.com`. Manche DNS- oder Werbefilter 
 
 Bis Version 0.3.0-beta.2 wurde das normale Ladeende-Bit fälschlich als „Cell overvoltage“ gemeldet. Ab 0.3.0-beta.3 ist es ein Hinweis, kein Alarm. Siehe [Batteriewissen](Batteriewissen#ladeende-und-statusmeldung-charge-stop).
 
+### Restenergie, Kapazität oder Vollzyklen stimmen nicht (LVS)
+
+Die BMU meldet LVL und LVS gleich. Unter Konfigurieren → Schritt 1 die **Nennkapazität je Modul** auf 4,0 kWh (LVS 4.0) stellen.
+
 ### Fehler melden
 
 Issue auf GitHub anlegen und die **Diagnose** anhängen (Einstellungen → Geräte & Dienste → BYD Battery-Box → ⋮ → Diagnose herunterladen). Für die Protokollanalyse im Protokoll-Logger `custom_components.byd_battery_box: debug` setzen.

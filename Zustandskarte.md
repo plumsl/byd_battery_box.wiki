@@ -13,7 +13,7 @@
 | **Ampel** (oben rechts) | Schlechteste Bewertung aller BMS. |
 | **Gesundheit (SOH)** | SOH der BMU in %. |
 | **Vollzyklen** | Entladene Energie seit Inbetriebnahme ÷ Nennkapazität. 1 Vollzyklus = einmal die gesamte Nennkapazität entladen, egal in wie vielen Teilentladungen. |
-| **Nutzbare Kapazität** | Nennkapazität × SOH, darunter die Nennkapazität (15,36 kWh je LVL). |
+| **Nutzbare Kapazität** | Nennkapazität × SOH, darunter die Nennkapazität (Nennkapazität je Modul × Anzahl der BMS, einstellbar: LVL 15,36 kWh, LVS 4,0 kWh). |
 | **Letzter Zyklus** | Entladene Energie zwischen den letzten beiden Vollladungen und wie tief entladen wurde. |
 
 ## Ein Block je BMS

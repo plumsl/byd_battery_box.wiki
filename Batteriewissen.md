@@ -14,6 +14,8 @@ Diese Seite erklärt, wie eine Battery-Box LVL aufgebaut ist, was normale Werte 
 | **BMS** (Battery Management System) | Eins pro LVL-Turm, sitzt oben. Misst 16 Zellspannungen und 8 Temperaturen, steuert das Balancing. |
 | **Batteriemodule B1 und B2** | Zwei pro Turm übereinander, je 8 LFP-Zellen in Reihe. Zusammen 16 Zellen in Reihe = 51,2 V Nennspannung, 15,36 kWh. |
 
+**LVS:** Bei der Battery-Box LVS ist jedes LVS-4.0-Modul ein eigenes BMS mit 16 Zellen und 4,0 kWh. Die Integration funktioniert gleich; in den Optionen die Nennkapazität je Modul auf 4,0 kWh stellen.
+
 Mehrere Türme sind **parallel** geschaltet: Sie haben immer dieselbe Spannung, der Strom teilt sich auf. Darauf beruht die [Zustandsanalyse](#zustandsanalyse-wie-die-werte-entstehen).
 
 ## LFP-Zellen
@@ -66,7 +68,7 @@ Die Integration zeigt diesen Zustand als Hinweis **„Charge stop: cell voltage 
 
 - **SOC** ist eine Schätzung des BMS (Ladungszählung). Die BMS einer Anlage zeigen unterwegs leicht unterschiedliche Werte (Beispiel: 27,4 / 26,0 / 26,5 %) und gleichen sich bei Vollladung wieder an. Unterschiede von wenigen Prozent sind normal.
 - **SOH** ist die Einschätzung des Herstellers zur verbliebenen Kapazität, nur in ganzen Prozent. Er ändert sich sehr langsam; ein Sprung um 1 % ist kein Ereignis.
-- **Vollzyklen:** Bei 15,36 kWh je Turm entspricht 1 Vollzyklus 46,1 kWh entladener Energie bei drei Türmen.
+- **Vollzyklen:** Bei 15,36 kWh je Turm entspricht 1 Vollzyklus 46,1 kWh entladener Energie bei drei Türmen (bei 2 × LVS 4.0: 8 kWh). Grundlage ist die eingestellte Nennkapazität je Modul.
 - **Wirkungsgrad:** Entladene ÷ geladene Energie, gemessen auf der Batterieseite. Etwa 90–92 % sind für Laden und Entladen zusammen normal (Beispielanlage: 91 %).
 
 ## Trägheit der BMU-Werte

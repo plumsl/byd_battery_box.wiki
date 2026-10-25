@@ -43,7 +43,7 @@ Each vertical bar is one cell, labelled with its voltage in mV. The **colour sho
 
 The full colour is reached at ±`scale_mv` (default 15 mV). At medium SOC all cells look almost equally green – normal for LFP. Differences only show up when full or nearly empty (see [Battery Knowledge](Battery-Knowledge#the-flat-voltage-curve)).
 
-A small **triangle** at the top of a cell marks the **weakest cell** of this BMS from the health analysis. A coloured frame marks balancing cells when `show_balancing_cells` is enabled (experimental, the bit order is not yet confirmed).
+A small **triangle** at the top of a cell marks the **weakest cell** of this BMS from the health analysis. A coloured frame marks balancing cells when `show_balancing_cells` is enabled (bit order fixed in 0.3.1 and confirmed on an LVS).
 
 ### Temperature sensors
 

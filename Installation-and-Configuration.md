@@ -24,12 +24,13 @@ The integration creates a device **BYD Battery-Box** (BMU) and one device **BYD 
 
 ![Polling intervals](https://raw.githubusercontent.com/plumsl/byd_battery_box/main/docs/images/options-intervals.png)
 
-### Step 1: Polling intervals
+### Step 1: Polling and battery
 
 | Option | Default | Range | Meaning |
 |---|---|---|---|
 | Overview interval | 30 s | 10–600 s | SOC, current, power and energy counters of the BMU. One small request. |
 | Cell data interval | 300 s | 60–3600 s | Cell voltages, temperatures and details of every BMS. One cycle takes about 5 s per BMS; Be Connect cannot connect meanwhile. |
+| Nominal capacity per module | 15.36 kWh | 1–30 kWh | Energy of one module (one BMS). **LVL 15.4: 15.36 kWh, LVS 4.0: 4.0 kWh.** The BMU reports LVL and LVS with the same type code, so LVS must be set here. Affects remaining energy, usable capacity and full cycles; below 8 kWh the devices are named "LVS". (from 0.3.1) |
 
 Intervals below 10 s / 60 s are blocked: the BMU itself updates its values with a delay (see [Battery Knowledge](Battery-Knowledge#lag-of-the-bmu-values)), faster polling only adds load.
 

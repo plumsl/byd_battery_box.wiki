@@ -14,6 +14,8 @@ This page explains how a Battery-Box LVL is built, which values are normal and h
 | **BMS** (battery management system) | One per LVL tower, at the top. Measures 16 cell voltages and 8 temperatures and controls balancing. |
 | **Battery modules B1 and B2** | Two per tower, stacked, each with 8 LFP cells in series. Together 16 cells in series = 51.2 V nominal, 15.36 kWh. |
 
+**LVS:** In a Battery-Box LVS every LVS 4.0 module is its own BMS with 16 cells and 4.0 kWh. The integration works the same; set the nominal capacity per module to 4.0 kWh in the options.
+
 Several towers are connected **in parallel**: they always have the same voltage and share the current. The [health analysis](#health-analysis-how-the-values-are-determined) is based on this.
 
 ## LFP cells
@@ -66,7 +68,7 @@ The integration shows this state as the note **"Charge stop: cell voltage high"*
 
 - **SOC** is an estimate of the BMS (charge counting). The BMS of one system show slightly different values during a cycle (example: 27.4 / 26.0 / 26.5 %) and align again on full charge. Differences of a few percent are normal.
 - **SOH** is the manufacturer's estimate of the remaining capacity, in whole percent only. It changes very slowly; a step of 1 % is not an event.
-- **Full cycles:** with 15.36 kWh per tower, 1 full cycle equals 46.1 kWh discharged with three towers.
+- **Full cycles:** with 15.36 kWh per tower, 1 full cycle equals 46.1 kWh discharged with three towers (2 × LVS 4.0: 8 kWh). It is based on the configured nominal capacity per module.
 - **Efficiency:** discharged ÷ charged energy, measured on the battery side. About 90–92 % for charging and discharging together is normal (example system: 91 %).
 
 ## Lag of the BMU values
